@@ -1,6 +1,8 @@
 name: Linting
 on:
-  workflow_dispatch:
+  push:
+    branches:
+      - feature/dev
 
 jobs:
   lint:
